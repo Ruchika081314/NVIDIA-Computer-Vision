@@ -1,0 +1,5 @@
+3 objects detected
+3 98.6% (46, 58, 130, 170)
+8 66.6% (208, 58, 292, 170)
+2 95.0% (370, 58, 454, 170)
+Report: results/cli/report.html
